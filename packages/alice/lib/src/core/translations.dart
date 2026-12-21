@@ -230,6 +230,8 @@ class Translations {
         TranslationKey.jsonViewerCopySubtree: "Copy JSON subtree",
 
         TranslationKey.jsonViewerCopied: "Copied to clipboard.",
+        TranslationKey.callDetailsCurlCopied:
+            "cURL command copied to clipboard.",
       },
     );
   }
@@ -450,6 +452,8 @@ class Translations {
         TranslationKey.jsonViewerCopySubtree: "Kopiuj poddrzewo JSON",
 
         TranslationKey.jsonViewerCopied: "Skopiowano do schowka.",
+        TranslationKey.callDetailsCurlCopied:
+            "Skopiowano polecenie cURL do schowka.",
       },
     );
   }

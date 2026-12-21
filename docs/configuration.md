@@ -176,6 +176,8 @@ Alice alice = Alice(
 );
 ```
 
+The Copy cURL action stays available, because copying to the clipboard doesn't use the share sheet.
+
 ### Duplicate Request Detection
 Alice automatically detects and highlights N+1 duplicate requests (identical HTTP requests made within a short time window). This helps catch duplicate API calls in UI rebuilds or missing caching layers.
 
