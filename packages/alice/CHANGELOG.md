@@ -1,6 +1,7 @@
 ## Unreleased
 
 * Refactored README documentation for clearer structure, scannability, and voice.
+* Added a Copy cURL action to the call details menu that copies the call's cURL command to the clipboard. It stays available when `showShareButton` is `false` ([@AbdurahmanAlmehdi](https://github.com/AbdurahmanAlmehdi)).
 
 ## 2.0.0
 

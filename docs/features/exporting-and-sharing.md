@@ -34,3 +34,7 @@ Because native file sharing behaves differently on web browsers, Alice includes 
 
 In addition to full exports, you can easily share a specific request as a **cURL command**. 
 From the Call Details screen, tap the Share FAB (Floating Action Button) or use the overflow menu to select "Share cURL". This generates a ready-to-run terminal command containing the exact URL, headers, and body of the request, which is incredibly useful for instantly reproducing a backend issue.
+
+### Copy cURL
+
+To paste the command straight into a terminal, open the menu FAB on the Call Details screen and tap the copy icon. Alice copies the cURL command to the clipboard and confirms with a snackbar. Copying doesn't use the share sheet, so it is available even when `showShareButton` is `false`.

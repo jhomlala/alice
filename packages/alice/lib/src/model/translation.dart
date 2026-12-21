@@ -199,4 +199,5 @@ enum TranslationKey {
   jsonViewerCopySubtree,
 
   jsonViewerCopied,
+  callDetailsCurlCopied,
 }
